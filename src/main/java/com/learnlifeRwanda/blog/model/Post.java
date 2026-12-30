@@ -6,7 +6,7 @@ public class Post {
 	private String story;
 
 	public Post(Long id, String title, String story) {
-
+       //this.id is for blank and id is the value
 		this.id = id;
 		this.title = title;
 		this.story = story;
