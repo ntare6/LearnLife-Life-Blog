@@ -18,7 +18,7 @@ public class Application {
 		System.out.println("here is published time" +post.getPublishedAt());
 		//System.out.println(post.getStory());
 		//System.out.println(post.getTitle());
-		System.out.println(second.getPhotoFileName());
+		//System.out.println(second.getPhotoFileName());
 		
 		
 	}
