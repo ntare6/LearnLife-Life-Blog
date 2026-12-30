@@ -1,5 +1,7 @@
 package com.learnlifeRwanda.blog.model;
 
+//necessary import
+
 import java.time.Instant;
 
 public class Post {
